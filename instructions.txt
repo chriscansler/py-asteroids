@@ -1,0 +1,4 @@
+source .venv/bin/activate
+deactivate
+uv run -m pygame
+uv run main.py
